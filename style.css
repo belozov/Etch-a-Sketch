@@ -1,0 +1,17 @@
+#container {
+    height: 640px;
+    width: 640px;
+
+    display: flex;
+    flex-wrap: wrap;
+
+    border: 1px solid black
+}
+
+.cell{
+    box-sizing: border-box;
+}
+
+.painted{
+    background-color: black;
+}
